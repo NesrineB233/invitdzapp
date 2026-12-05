@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-script: 'Alex Brush', cursive;
+
+    --surface-canvas: #FAF8F5;
+    --surface-card: #FFFFFF;
+    --surface-tinted: #F5EFE6;
+    --ink-primary: #221C17;
+    --ink-secondary: #5E5349;
+    --ink-muted: #877A6E;
+    --accent-bronze: #9E6E49;
+    --accent-bronze-hover: #835837;
+    --accent-forest: #243226;
+    --hairline-border: #EAE2D7;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--ink-primary);
+    background-color: var(--surface-canvas);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-serif-cormorant {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-sans-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-script {
+  font-family: 'Alex Brush', cursive;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Gold & Metallic Foil typography accents */
+.foil-gold {
+  background: linear-gradient(135deg, #b88628 0%, #f5df98 38%, #b38728 68%, #8f6517 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #c5a059 0%, #ebd8a6 50%, #b88e3e 100%);
+}
+
+.rose-gold-foil {
+  background: linear-gradient(135deg, #b76e79 0%, #fbd5d7 45%, #b76e79 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.silver-foil {
+  background: linear-gradient(135deg, #8a9ba8 0%, #f0f4f8 40%, #758a99 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.paper-texture {
+  background-color: #fbf9f5;
+  background-image: radial-gradient(rgba(30, 20, 10, 0.035) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+.dark-paper-texture {
+  background-color: #121316;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 16px 16px;
+}
+
+/* 3D Perspective & Card Flip Helpers */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Subtle luxury card shadows */
+.card-shadow-lux {
+  box-shadow: 0 12px 32px -12px rgba(28, 25, 23, 0.08), 0 2px 6px -1px rgba(28, 25, 23, 0.04);
+}
+
+.envelope-shadow {
+  box-shadow: 0 25px 50px -12px rgba(28, 25, 23, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
